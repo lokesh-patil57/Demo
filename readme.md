@@ -1,0 +1,1 @@
+this is first setup for github code push locally through terminal
